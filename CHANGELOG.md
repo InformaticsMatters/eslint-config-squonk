@@ -1,3 +1,10 @@
+## [3.1.1](https://github.com/InformaticsMatters/eslint-config-squonk/compare/3.1.0...3.1.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* pin @types/node to 26.4.0 ([a83813e](https://github.com/InformaticsMatters/eslint-config-squonk/commit/a83813e7449773607a4264ae387501d152ffcaa0))
+
 # [3.1.0](https://github.com/InformaticsMatters/eslint-config-squonk/compare/3.0.5...3.1.0) (2026-05-01)
 
 
