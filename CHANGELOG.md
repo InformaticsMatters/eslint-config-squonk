@@ -1,3 +1,38 @@
+## [3.1.1](https://github.com/InformaticsMatters/eslint-config-squonk/compare/3.1.0...3.1.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* pin @types/node to 26.4.0 ([a83813e](https://github.com/InformaticsMatters/eslint-config-squonk/commit/a83813e7449773607a4264ae387501d152ffcaa0))
+
+# [3.1.0](https://github.com/InformaticsMatters/eslint-config-squonk/compare/3.0.5...3.1.0) (2026-05-01)
+
+
+### Features
+
+* add @eslint/compat package and update react plugin integration ([afda212](https://github.com/InformaticsMatters/eslint-config-squonk/commit/afda212b50530f3ceceb633f444a4614c7991d60))
+
+## [3.0.5](https://github.com/InformaticsMatters/eslint-config-squonk/compare/3.0.4...3.0.5) (2026-05-01)
+
+
+### Bug Fixes
+
+* update Node.js setup action to version 6 ([d4a30c3](https://github.com/InformaticsMatters/eslint-config-squonk/commit/d4a30c399872e69f0d6cbc3f8fcbb7a0ee9126fa))
+
+## [3.0.4](https://github.com/InformaticsMatters/eslint-config-squonk/compare/3.0.3...3.0.4) (2025-12-31)
+
+
+### Bug Fixes
+
+* update tsParserOptions to use projectService instead of project ([fc6ab88](https://github.com/InformaticsMatters/eslint-config-squonk/commit/fc6ab88c017656d3d9e05fe321fb9b01c5bb5f1d))
+
+## [3.0.3](https://github.com/InformaticsMatters/eslint-config-squonk/compare/3.0.2...3.0.3) (2025-12-31)
+
+
+### Bug Fixes
+
+* update package rules to include major updates for semantic versioning ([9be3afd](https://github.com/InformaticsMatters/eslint-config-squonk/commit/9be3afd898d437f0cb5a030875c92aee7e98c9ff))
+
 ## [3.0.3-dev.1](https://github.com/InformaticsMatters/eslint-config-squonk/compare/3.0.2...3.0.3-dev.1) (2025-12-31)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "@squonk/eslint-config",
-  "version": "3.0.3-dev.1",
+  "version": "3.1.1",
   "description": "ESLint config used by Squonk front-end apps",
   "type": "module",
   "main": "index.js",
@@ -16,27 +16,28 @@
   },
   "homepage": "https://github.com/InformaticsMatters/eslint-config-squonk#readme",
   "dependencies": {
-    "@eslint/eslintrc": "3.3.3",
-    "@eslint/js": "9.39.2",
-    "@next/eslint-plugin-next": "16.1.1",
-    "@types/node": "22.19.3",
-    "eslint": "9.39.2",
+    "@eslint/compat": "2.0.5",
+    "@eslint/eslintrc": "3.3.5",
+    "@eslint/js": "10.0.1",
+    "@next/eslint-plugin-next": "16.2.4",
+    "@types/node": "26.4.0",
+    "eslint": "10.2.1",
     "eslint-import-resolver-typescript": "4.4.4",
-    "eslint-mdx": "3.6.2",
-    "eslint-plugin-import-x": "4.16.1",
-    "eslint-plugin-mdx": "3.6.2",
+    "eslint-mdx": "3.7.0",
+    "eslint-plugin-import-x": "4.16.2",
+    "eslint-plugin-mdx": "3.7.0",
     "eslint-plugin-react": "7.37.5",
-    "eslint-plugin-react-hooks": "7.0.1",
-    "eslint-plugin-simple-import-sort": "12.1.1",
-    "eslint-plugin-unicorn": "62.0.0",
-    "eslint-plugin-unused-imports": "4.3.0",
-    "typescript": "5.9.3",
-    "typescript-eslint": "8.50.1"
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-simple-import-sort": "13.0.0",
+    "eslint-plugin-unicorn": "64.0.0",
+    "eslint-plugin-unused-imports": "4.4.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.59.1"
   },
   "devDependencies": {
+    "@semantic-release/changelog": "6.0.3",
     "@semantic-release/exec": "7.1.0",
     "@semantic-release/git": "10.0.1",
-    "@semantic-release/changelog": "6.0.3",
-    "semantic-release": "25.0.2"
+    "semantic-release": "25.0.3"
   }
 }
